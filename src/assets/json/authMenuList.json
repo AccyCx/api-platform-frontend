@@ -1,0 +1,50 @@
+{
+  "code": 200,
+  "msg": "成功",
+  "data": [
+    {
+      "path": "/home/index",
+      "name": "home",
+      "component": "/home/index",
+      "meta": {
+        "icon": "HomeFilled",
+        "title": "首页大盘",
+        "isLink": "",
+        "isHide": false,
+        "isFull": false,
+        "isAffix": true,
+        "isKeepAlive": true
+      }
+    },
+    {
+      "path": "/interface",
+      "name": "interface",
+      "redirect": "/interface/list",
+      "meta": {
+        "icon": "List",
+        "title": "接口大厅",
+        "isLink": "",
+        "isHide": false,
+        "isFull": false,
+        "isAffix": false,
+        "isKeepAlive": true
+      },
+      "children": [
+        {
+          "path": "/interface/list",
+          "name": "interfaceList",
+          "component": "/proTable/useProTable/index", 
+          "meta": {
+            "icon": "Menu",
+            "title": "全部接口",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false,
+            "isKeepAlive": true
+          }
+        }
+      ]
+    }
+  ]
+}
